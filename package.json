@@ -18,7 +18,7 @@
     "dev": "react-router dev",
     "check": "react-router typegen && tsc && biome check",
     "test": "vitest",
-    "build": "react-router build && mv build/client/404/index.html build/client/404.html",
+    "build": "react-router build && node scripts/rename-404.mjs",
     "start": "firebase emulators:start --only hosting --project devtoysweb",
     "deploy": "firebase deploy --project devtoysweb"
   },
@@ -30,6 +30,7 @@
     "change-case": "^5.4.4",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
+    "firebase-tools": "^14.27.0",
     "fuse.js": "^7.1.0",
     "html-escaper": "^3.0.3",
     "isbot": "^5.1.36",
